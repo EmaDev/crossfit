@@ -1,0 +1,18 @@
+"use client";
+
+import { useEffect, type ReactNode } from "react";
+
+export function ServiceWorkerProvider({ children }: { children: ReactNode }) {
+  useEffect(() => {
+    if (process.env.NODE_ENV !== "production") return;
+    if (!("serviceWorker" in navigator)) return;
+
+    navigator.serviceWorker
+      .register("/sw.js", { scope: "/", updateViaCache: "none" })
+      .catch((err) => {
+        console.error("SW registration failed:", err);
+      });
+  }, []);
+
+  return <>{children}</>;
+}

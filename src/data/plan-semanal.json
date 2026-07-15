@@ -1,0 +1,159 @@
+{
+  "programa": "PLANI-SEMANAL",
+  "semana": [
+    {
+      "dia": "LUNES",
+      "entrada_en_calor": {
+        "tipo": "Tabata",
+        "ejercicios": [
+          "Shuttle Run",
+          "Sit Ups",
+          "Espinales Superman",
+          "Front Squats"
+        ]
+      },
+      "skill_fuerza": {
+        "nombre": "Front Squat",
+        "detalle": "Hacer algunas series de aproximación",
+        "esquema": "5 series de 4 repeticiones"
+      },
+      "metcon_wod": {
+        "nombre": "10 Rounds",
+        "tipo": "rondas",
+        "rondas": 10,
+        "ejercicios": [
+          { "movimiento": "Box Jump Overs / Box Jump", "reps": 10 },
+          { "movimiento": "Sit Ups", "reps": 20 },
+          { "movimiento": "Front Squat", "reps": 10 },
+          { "movimiento": "T2B", "reps": 5, "nota": "bien realizados o buenos" }
+        ]
+      }
+    },
+    {
+      "dia": "MARTES",
+      "entrada_en_calor": {
+        "tipo": "15-10-5 (repeticiones)",
+        "ejercicios": [
+          "Vuelos laterales con discos pequeños",
+          "Remo con barra",
+          "Hollow rocks",
+          "Push Jerk"
+        ]
+      },
+      "skill_fuerza": {
+        "nombre": "Push Jerk",
+        "esquema": "8-6-5-4-3-2"
+      },
+      "metcon_wod": {
+        "nombre": "4 Rondas - TC 18min",
+        "tipo": "for_time_cap",
+        "rondas": 4,
+        "time_cap_min": 18,
+        "ejercicios": [
+          { "movimiento": "Power Clean & Jerk", "reps": 10, "carga": "50/35" },
+          { "movimiento": "Wall Ball", "reps": 20, "carga": "9/6" },
+          { "movimiento": "Double Unders / Single Skips / Jumping Jacks", "reps": "50 DU / 100 SS / 130 JJ" }
+        ],
+        "nota_extra": {
+          "condicion": "Si termina el WOD antes del tiempo estipulado",
+          "accion": "Realizar automáticamente trabajo adicional (sentadillas libres) sin parar hasta completar el tiempo total de trabajo de 18 minutos",
+          "texto_original_incompleto": true
+        }
+      }
+    },
+    {
+      "dia": "MIERCOLES",
+      "entrada_en_calor": {
+        "tipo": "30-20-10",
+        "ejercicios": [
+          "Estocadas Alternadas libres",
+          "Abdominales bolita",
+          "Superman Alternado"
+        ],
+        "nota": "30 de cada ejercicio - 20 de cada ejercicio - 10 de cada ejercicio"
+      },
+      "skill_fuerza": {
+        "nombre": "Deadlift a 1 pierna",
+        "esquema": [
+          "8 x pierna",
+          "2 series de 6 x pierna",
+          "2 series de 4 x pierna"
+        ]
+      },
+      "metcon_wod": {
+        "nombre": "WOD Tipo Hyrox",
+        "tipo": "amrap",
+        "duracion_min": 20,
+        "estructura": "circuito repetido (10 pasadas de carrera intercaladas)",
+        "ejercicios": [
+          { "movimiento": "Run", "reps": "10 pasadas" },
+          { "movimiento": "Estocadas con peso (doble farmer o back sandbag)", "reps": "5 pasadas" },
+          { "movimiento": "Run", "reps": "10 pasadas" },
+          { "movimiento": "Burpees Broad Jump", "reps": "5 pasadas" },
+          { "movimiento": "Run", "reps": "10 pasadas" },
+          { "movimiento": "Farmer Carry (db/kb) + Deadlift KB al finalizar las 5 pasadas", "reps": "5 pasadas + 10 deadlift kb" }
+        ],
+        "nota_coach": "PROFES: hacer segmentos de 10 metros (a lo largo del salón de crossfit) o usar salón de funcional"
+      }
+    },
+    {
+      "dia": "JUEVES",
+      "entrada_en_calor": {
+        "tipo": "Tabata",
+        "ejercicios": [
+          "Shoulder Tap",
+          "Shuttle Run",
+          "GTOH",
+          "Bottom Press con KB"
+        ]
+      },
+      "skill_fuerza": {
+        "nombre": "Práctica de HSPU / Vertical / HSW",
+        "detalle": "Que el alumno elija la debilidad a trabajar"
+      },
+      "metcon_wod": {
+        "nombre": "AMRAP 15min - Detox",
+        "tipo": "amrap",
+        "duracion_min": 15,
+        "ejercicios": [
+          { "movimiento": "DB Snatch", "reps": 12 },
+          { "movimiento": "Pull Ups", "reps": 10 },
+          { "movimiento": "Burpees over the DB", "reps": 10 },
+          { "movimiento": "HSPU / Pike Push Ups", "reps": 12 }
+        ],
+        "extra": {
+          "nombre": "Tabata final",
+          "detalle": "Abs a elección del coach"
+        }
+      }
+    },
+    {
+      "dia": "VIERNES",
+      "entrada_en_calor": {
+        "tipo": "Tabata",
+        "ejercicios": [
+          "Sprawl",
+          "Russian Twist",
+          "Front Squat",
+          "Press Estricto"
+        ]
+      },
+      "skill_fuerza": {
+        "nombre": "Thrusters",
+        "calentamiento": "10 activación con barra vacía",
+        "esquema": "6-5-4-4-2-2"
+      },
+      "metcon_wod": {
+        "nombre": "WOD Sprint en Parejas",
+        "tipo": "amrap_parejas",
+        "duracion_min": 16,
+        "ejercicios": [
+          { "movimiento": "Thrusters", "reps": 5 },
+          { "movimiento": "Burpees over the bar", "reps": 5 },
+          { "movimiento": "Hang Power Clean", "reps": 5 }
+        ],
+        "nota_extra": "Vas tú, luego yo: uno hace, el otro descansa. Usar peso liviano para hacer sprint y quemar... (texto original incompleto en la fuente)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+/* next-themes pone la clase .dark en <html>; este custom-variant
+   permite usar dark:* tanto cuando .dark está en el propio elemento
+   como cuando está en cualquier ancestro. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ============================
+   TOKENS DE TEMA (genera utilidades bg-primary, text-foreground, etc.)
+   Los valores se sobreescriben en .dark más abajo.
+   ============================ */
+@theme {
+  --color-primary: #ef3b36;
+  --color-primary-hover: #d92f2a;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f5f5f5;
+  --color-foreground: #0a0a0a;
+  --color-muted: #71717a;
+  --color-border: #e5e5e5;
+  --color-accent: #ef3b36;
+  --color-danger: #ef4444;
+  --color-success: #22c55e;
+
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
+  --font-display: var(--font-barlow), sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Safe-area insets (PWA notch/dynamic island/home-bar)
+     Generan utilidades pt-safe-top, pb-safe-bottom, top-safe-top, etc. */
+  --spacing-safe-top: env(safe-area-inset-top);
+  --spacing-safe-bottom: env(safe-area-inset-bottom);
+  --spacing-safe-left: env(safe-area-inset-left);
+  --spacing-safe-right: env(safe-area-inset-right);
+}
+
+/* ============================
+   TEMA OSCURO — sobrescribe los CSS vars; las utilidades los referencian
+   con var(), así que cambian automáticamente cuando se aplica .dark
+   (tema por defecto de la app: identidad "gimnasio" oscura y acento rojo)
+   ============================ */
+.dark {
+  --color-primary: #ef3b36;
+  --color-primary-hover: #ff5c52;
+  --color-surface: #0a0a0a;
+  --color-surface-alt: #171717;
+  --color-foreground: #fafafa;
+  --color-muted: #a3a3a3;
+  --color-border: #262626;
+  --color-accent: #ef3b36;
+  --color-danger: #f87171;
+  --color-success: #4ade80;
+}
+
+/* ============================
+   BASE & PWA — comportamiento "app nativa"
+   ============================ */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+
+  /* Bloquea pinch-zoom (mantiene pan/scroll) */
+  touch-action: pan-x pan-y;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-surface);
+  color: var(--color-foreground);
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+
+  /* Sin selección por defecto, sin callout largo en iOS */
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* Pero PERMITÍ selección en contenido textual e inputs */
+input,
+textarea,
+[contenteditable="true"],
+p,
+code,
+pre {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+/* Sin doble-tap zoom en elementos interactivos (iOS) */
+button,
+a,
+[role="button"] {
+  touch-action: manipulation;
+}
+
+/* Eliminar highlight en taps móviles */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Scrollbar sutil */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-surface-alt);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-muted);
+  border-radius: 3px;
+}
+
+/* Oculta scrollbar en carruseles horizontales (chips de ejercicios, modos) */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Pulso al dar like en un comentario */
+@keyframes like-pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.4);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.like-pulse {
+  display: inline-flex;
+  animation: like-pulse 0.35s ease-out;
+}

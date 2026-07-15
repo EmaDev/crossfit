@@ -1,0 +1,19 @@
+{
+  "name": "CrossFit Team 19:30",
+  "short_name": "CF Team 19:30",
+  "description": "Rutina del día, temporizadores y calculadora de RM para CrossFit Team 19:30.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a0a",
+  "theme_color": "#ef3b36",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
